@@ -1,7 +1,6 @@
 # CIS*2520 Assignment 0
 
 ## Build Instructions 
-```bash
 make
 LD_LIBRARY_PATH=./lib ./bin/a0
 
